@@ -39,6 +39,6 @@ I understand the process first, then the system.
 | Project | Problem solved | Built with |
 |---|---|---|
 | [QuaiTrack](https://github.com/jairon-eng/quaitrack-public) · [live demo](https://quaitrack.vercel.app) | In a 20-door warehouse, doors, trailer moves and diesel requests were coordinated by radio and paper; information was lost at shift handover. I mapped the process by role (coordinator, shunter, admin), modelled the data and built a real-time board with activity log and PDF/Excel reports. | ASP.NET Core · SignalR · PostgreSQL · React |
-| [MichePulse](https://jairon-portfolio.vercel.app/#projets) | Exam preparation was spread across Excel, Word and separate question banks. I structured 200+ real cases with a data importer, set priority rules in PostgreSQL and added row-level security and reminders. In daily use. | Supabase · PostgreSQL · React |
+| [MichePulse](https://jairon-portfolio.vercel.app/#projets) | Active-recall study method for medical exams: the student logs each mistake, and topics come back based on how often they were missed and how long ago. Spaced repetition, push reminders, row-level security. In daily use. | Supabase · PostgreSQL · React |
 
 → Full case studies: [jairon-portfolio.vercel.app](https://jairon-portfolio.vercel.app/)
