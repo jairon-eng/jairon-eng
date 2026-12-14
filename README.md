@@ -2,8 +2,8 @@
 
 # Jairon Herrera
 
-**Systems Analyst · Application & ERP Support** · Québec, Canada 🇨🇦
-I understand the process first, then the system.
+**Junior Software Developer · Application Support** · Québec, Canada 🇨🇦
+C# / .NET · React · SQL · REST APIs — I build systems and fix them in production.
 
 [Portfolio](https://jairon-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jherreram) · [Email](mailto:jairo2198herrera@gmail.com)
 
@@ -15,16 +15,16 @@ I understand the process first, then the system.
 
 - Hands-on knowledge of logistics operations in Québec since 2022: receiving, warehousing, yard and dock coordination, shipping.
 - Studying **AZ-900** (Azure Fundamentals).
-- Open to **Application Support / ERP Support / Junior Systems Analyst** roles · remote or on-site · **Open work permit**.
+- Open to **Junior Software Developer / Trainee / Integration / Application Support** roles · remote · **Open work permit (Canada)**.
 - Languages: Español (native) · Français · English.
 
 ---
 
 **What I do**
 
-- **Analysis:** gather and restate user needs, map processes, write functional specifications.
-- **Data:** SQL (PostgreSQL, SQL Server), data modelling, data import and migration, reports.
-- **Support:** troubleshoot from data and logs, write user guides, explain technical issues to non-technical teams.
+- **Development:** C# / .NET 8, ASP.NET Core, Entity Framework Core, REST APIs, SignalR, React, TypeScript, GitHub Actions, Docker.
+- **Data:** SQL (PostgreSQL, SQL Server), relational modelling, data migration, row-level security.
+- **Application support:** troubleshoot from logs, SQL and code, fix bugs, write user guides — in French, Spanish and English.
 
 <div align="center">
 
